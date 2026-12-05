@@ -164,6 +164,11 @@ is absent.
   present; otherwise it falls back to recent handoffs/journal.
 - **Companion skills** — `pickup` needs `branch`; several skills mention `/pm` and `/focus` as
   optional daily drivers (not included here).
+- **A hardware deck (Linux)** — [linux-coding-deck](https://github.com/iamneilroberts/linux-coding-deck)
+  drives a VSDinside Stream Dock N1 macro pad: one key per agent session, a context meter on each,
+  and a Handoff key that sends `/handoff`, checks the file it wrote, sends `/clear`, then sends
+  `/pickup <that file>` in the same terminal. It relies on the `handoff` and `pickup` skills from
+  this repo; nothing here depends on it.
 - **A publish target for `brag`** — `brag` writes showcase pages to a local `showcase/` dir by
   default; it only deploys if you've wired up a publish command, and never automatically.
 
